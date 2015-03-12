@@ -7,3 +7,5 @@ FORMAT-
 Element ID:Protons:Neutrons:Electrons
 
 All data written to this file is found in /Networking/ElementStorageManager.java
+
+This file is placed in .minecraft.
