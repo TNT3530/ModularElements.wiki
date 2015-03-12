@@ -4,7 +4,7 @@ List of In-game blocks and their functionality.
 ## Machines
 
 ### Atomic Workbench 
-Used to create elements using Protons, Neutrons and Electrons. Uses Coal and Golden Apples as fuel. Place the atomic components into the lower three slots, coal into the top left, and the Basic Element into the middle left. The created element will be outputted in the rightmost slot. For copying elements, place the original into the left middle slot, and the needed atomic components into the lower three. The stack size will be enlarged while using the given components. 
+Used to create elements using Protons, Neutrons and Electrons. Uses Coal and Golden Apples as fuel. Place the atomic components into the lower three slots, coal into the top left, and the Basic Element into the middle left. The created element will be outputted in the rightmost slot. For copying elements, place the original into the left middle slot, and the needed atomic components into the lower three. The stack size will be enlarged while using the up the given components. 
 
 ### Tool Infuser
 Used to infuse Basic Tools with user created Elements. This transfers their properties to the tool, making them mine faster, do more damage, etc. The standard fuels of Coal and Golden Apples are able to be used in the top left slot, and below that is where a stack of 32 of the element wanting to be applied is placed. Put the basic tool into the lower left slot, and the new infused one is returned in the right one. See Tool Infuser page for actual property calculations and applications.
